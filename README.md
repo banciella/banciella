@@ -47,7 +47,7 @@
 
 
 
-Sou estudante de Análise e Desenvolvimento de Sistemas e atuo na área de Supply Chain na Unilever, trabalhando com dados, automações e melhoria de processos.
+Sou profissional de Dados, formado em Análise e Desenvolvimento de Sistemas, com experiência em Engenharia de Dados e Analytics na Unilever, atuando no desenvolvimento de pipelines de dados, processos de ETL, automações e soluções analíticas que transformam dados em informações estratégicas, otimizam processos e apoiam a tomada de decisão na área de Supply Chain.
 
 📊 No dia a dia, desenvolvo soluções utilizando Power BI, Power Query e Power Automate, transformando dados operacionais em informações úteis para análise e tomada de decisão.
 
