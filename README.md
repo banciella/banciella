@@ -67,57 +67,42 @@ Sou estudante de Análise e Desenvolvimento de Sistemas e atuo na área de Suppl
 
   
 
-<!-- ===================== TECNOLOGIAS ===================== --> 
+<!-- ===================== TECNOLOGIAS ===================== -->
 
-<img src="https://raw.githubusercontent.com/banciella/banciella/main/assets/divider.png" width="100%"/> 
+<img src="https://raw.githubusercontent.com/banciella/banciella/main/assets/divider.png" width="100%"/>
 
-  
+## 🛠️ &nbsp;Tecnologias
 
-## 🛠️ &nbsp;Tecnologias 
+<div align="center">
 
-  
+**Linguagens & Processamento**
 
-<div align="center"> 
+<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/Apache%20Spark-0d1117?style=for-the-badge&logo=apachespark&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/PySpark-0d1117?style=for-the-badge&logo=apachespark&logoColor=58A6FF"/>
 
-  
+**Cloud & Plataformas**
 
-**Linguagens & Processamento** 
+<img src="https://img.shields.io/badge/Microsoft%20Azure-0d1117?style=for-the-badge&logo=icloud&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/Databricks-0d1117?style=for-the-badge&logo=databricks&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/AWS%20S3-0d1117?style=for-the-badge&logo=amazons3&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/AWS%20Athena-0d1117?style=for-the-badge&logo=amazonaws&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=58A6FF"/>
 
-  
+**Orquestração & Mensageria**
 
-<img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=58A6FF"/> 
+<img src="https://img.shields.io/badge/Apache%20Airflow-0d1117?style=for-the-badge&logo=apacheairflow&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/Apache%20Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=58A6FF"/>
 
-<img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=58A6FF"/> 
+**BI & Analytics**
 
-<img src="https://img.shields.io/badge/Apache%20Spark-0d1117?style=for-the-badge&logo=apachespark&logoColor=58A6FF"/> 
+<img src="https://img.shields.io/badge/Power%20BI-0d1117?style=for-the-badge&logo=powerbi&logoColor=58A6FF"/>
+<img src="https://img.shields.io/badge/Power%20Query-0d1117?style=for-the-badge&logo=microsoftexcel&logoColor=58A6FF"/>
 
-  
+</div>
 
-**Cloud & Plataformas** 
-
-  
-
-<img src="https://img.shields.io/badge/Microsoft%20Azure-0d1117?style=for-the-badge&logo=icloud&logoColor=58A6FF"/> 
-
-<img src="https://img.shields.io/badge/Databricks-0d1117?style=for-the-badge&logo=databricks&logoColor=58A6FF"/> 
-
-
-  
-**BI & Analytics** 
-
-  
-
-<img src="https://img.shields.io/badge/Power%20BI-0d1117?style=for-the-badge&logo=powerbi&logoColor=58A6FF"/> 
-
-<img src="https://img.shields.io/badge/Power%20Query-0d1117?style=for-the-badge&logo=microsoftexcel&logoColor=58A6FF"/> 
-
-  
-
-</div> 
-
-  
-
-<br/> 
+<br/>
 
   
 
