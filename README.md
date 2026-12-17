@@ -90,7 +90,7 @@ Sou estudante de Análise e Desenvolvimento de Sistemas e atuo na área de Suppl
 <img src="https://img.shields.io/badge/AWS%20Athena-0d1117?style=for-the-badge&logo=amazonaws&logoColor=58A6FF"/>
 <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=58A6FF"/>
 
-**Orquestração & Mensageria**
+**Orquestração & Streaming**
 
 <img src="https://img.shields.io/badge/Apache%20Airflow-0d1117?style=for-the-badge&logo=apacheairflow&logoColor=58A6FF"/>
 <img src="https://img.shields.io/badge/Apache%20Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=58A6FF"/>
